@@ -19,6 +19,8 @@ knobs get re-checked on this kit's dev window before submitting:
 - Guardrail filler: past 25k slots, if fewer than 24 mints have
   round-tripped, round-trip 0.011 SOL on a liquid coin so the
   20-distinct-mints minimum holds even in a quiet final window.
+  The reserve bar for a filler coin relaxes from 15 to 5 SOL after
+  60k slots, when waiting for a deep curve risks missing the bar.
 
 Deterministic: no clock, no randomness; candidates sort by an
 explicit score with the mint as tie-break.
